@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+
+    /* Navbar */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #222;
+      padding: 15px 50px;
+      color: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav h2 {
+      margin: 0;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+    }
+    nav ul li {
+      margin-left: 20px;
+    }
+    nav ul li a {
+      text-decoration: none;
+      color: #fff;
+      transition: 0.3s;
+    }
+    nav ul li a:hover {
+      color: #4da6ff;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      color: #fff;
+      text-align: center;
+    }
+    /* Blurred background */
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: url("hero-bg.jpg") no-repeat center center/cover;
+      filter: blur(8px);
+      transform: scale(1.1); 
+      z-index: -2;
+    }
+    
+    .hero-content {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 40px;
+      padding: 20px;
+      max-width: 1000px;
+    }
+    .hero-img img {
+      width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+    }
+    .hero-text {
+      max-width: 500px;
+      text-align: left;
+    }
+    .hero-text h1 {
+      font-size: 40px;
+      margin-bottom: 15px;
+    }
+    .hero-text p {
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+    .hero-text .btn {
+      padding: 10px 20px;
+      background: #4da6ff;
+      color: #fff;
+      border-radius: 5px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .hero-text .btn:hover {
+      background: #1a75ff;
+    }
+
+    /* About Section */
+    .about {
+      display: flex;
+      align-items: center;
+      padding: 60px 50px;
+      gap: 40px;
+    }
+    .about img {
+      width: 300px;
+      border-radius: 10px;
+    }
+    .about-text h2 {
+      margin-bottom: 15px;
+    }
+    .about-text p {
+      margin-bottom: 20px;
+    }
+    .about-text .btn {
+      background: #4da6ff;
+      padding: 10px 20px;
+      color: #fff;
+      border-radius: 5px;
+      text-decoration: none;
+    }
+
+    /* Footer */
+    footer {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    /* Responsive */
+    @media(max-width: 768px) {
+      .hero-content {
+        flex-direction: column;
+        text-align: center;
+      }
+      .hero-img img {
+        width: 200px;
+      }
+      .about {
+        flex-direction: column;
+        text-align: center;
+      }
+      .hero-text {
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <h2>Online Portfolio</h2>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About Me</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#works">Works</a></li>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-img">
+        <img src="my-photo.jpg" alt="My Photo">
+      </div>
+      <div class="hero-text">
+        <h1>SHREY SINGH</h1>
+        <p>Hi, I am a BTECH Degree and diploma holder student. I am fresher in IT Sector as a web developer.</p>
+        <a href="#contact" class="btn">Hire Me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <img src="my-photo.jpg" alt="About Me">
+    <div class="about-text">
+      <h2>About Me</h2>
+      <p>Hi! I’m a web development student who loves designing and coding websites. I have experience with HTML, CSS, and JavaScript, and I’m excited to keep learning new technologies to become a full-stack developer.</p>
+      <p>As a web development student, I am developing strong skills in front-end and back-end technologies. My goal is to become a full-stack developer and contribute to real-world projects that make a difference.</p>
+      <a href="resume.pdf" download class="btn">Download Resume</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Shrey Singh | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
+
